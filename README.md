@@ -103,8 +103,7 @@ O **Frequentar** é um sistema inovador para registro de presença em instituiç
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/PauloMiguez/frequentar-web.git
-cd frequentar-web
+https://github.com/Jvms-s/Frequentar-.git
 ```
 
 ### 2. Instale as dependências
